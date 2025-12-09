@@ -1,0 +1,37 @@
+Species	Total abundance	ARGs number	MDRG number	VFDB 	HPB number
+Saccharomonospora azurea	43.46505831	6	0	2	0
+ZC4RG35 sp024103415	35.34996543	1	1	2	0
+Saccharomonospora viridis	4.855820374	7	1	2	1
+Rhodococcus rhodochrous	2.999152723	3	1	8	1
+Corynebacterium variabile	1.189830999	1	1	0	1
+Weizmannia coagulans_A	74.5323289	10	4	0	0
+Unclassified	72.09353207	5	2	0	0
+Unclassified	35.1342331	5	1	0	0
+Unclassified	89.519404	4	1	2	0
+Lacrimispora sp023386315	37.0059786	9	1	0	0
+Clostridium_AK sp900185645	30.85819648	13	4	4	0
+Clostridium_E jeddahense	28.53885022	6	1	0	0
+DTU010 sp900018335	38.70963876	3	0	1	0
+DTU010 sp002391385	29.13370656	3	1	4	0
+UBA4971 sp900019985	27.76754782	1	1	0	0
+Unclassified	53.18123017	1	0	0	0
+Pseudomonas_E alloputida	253.644405	24	13	33	0
+Paenirhodobacter ferrireducens	85.31859597	5	2	4	0
+Thiopseudomonas sp012719655	68.78716826	9	4	26	0
+Psychrobacter maritimus	68.51569526	8	3	4	0
+Methylocaldum sp002005105	57.32150605	7	4	5	0
+Unclassified	57.11150217	7	2	6	0
+Acinetobacter pseudolwoffii	51.49523665	18	12	23	0
+Pseudomonas_E lactis	41.71102843	25	14	37	0
+Brevundimonas bullata	39.19674515	5	3	5	0
+Brevundimonas naejangsanensis	38.65860032	2	2	3	1
+Unclassified	35.25094101	6	0	4	0
+Halopseudomonas formosensis	30.43381046	6	4	13	0
+Unclassified	28.47325022	7	3	2	0
+Unclassified	28.07911951	8	6	13	0
+Unclassified	27.6644821	5	1	7	0
+Stutzerimonas stutzeri	11.05995085	15	7	45	1
+Acinetobacter junii	7.36491375	14	9	30	1
+Proteus vulgaris	4.208878618	37	16	17	1
+Unclassified	78.85008175	8	1	0	0
+Defluviitoga tunisiensis	32.94811563	2	0	0	0

@@ -1,0 +1,41 @@
+Phylum	Species
+Actinomycetota	Saccharomonospora azurea
+Actinomycetota	ZC4RG35 sp024103415
+Actinomycetota	Saccharomonospora viridis
+Actinomycetota	Rhodococcus rhodochrous
+Actinomycetota	Corynebacterium variabile
+Bacillota	Weizmannia coagulans_A
+Bacillota	Unclassified
+Bacillota	Unclassified
+Bacillota_A	Unclassified
+Bacillota_A	Lacrimispora sp023386315
+Bacillota_A	Clostridium_AK sp900185645
+Bacillota_A	Clostridium_E jeddahense
+Bacillota_G	DTU010 sp900018335
+Bacillota_G	DTU010 sp002391385
+Bacillota_G	UBA4971 sp900019985
+Bacteroidota	Unclassified
+Chloroflexota	1
+Desulfobacterota	1
+Patescibacteria	1
+Pseudomonadota	Pseudomonas_E alloputida
+Pseudomonadota	Paenirhodobacter ferrireducens
+Pseudomonadota	Thiopseudomonas sp012719655
+Pseudomonadota	Psychrobacter maritimus
+Pseudomonadota	Methylocaldum sp002005105
+Pseudomonadota	Unclassified
+Pseudomonadota	Acinetobacter pseudolwoffii
+Pseudomonadota	Pseudomonas_E lactis
+Pseudomonadota	Brevundimonas bullata
+Pseudomonadota	Brevundimonas naejangsanensis
+Pseudomonadota	Unclassified
+Pseudomonadota	Halopseudomonas formosensis
+Pseudomonadota	Unclassified
+Pseudomonadota	Unclassified
+Pseudomonadota	Unclassified
+Pseudomonadota	Stutzerimonas stutzeri
+Pseudomonadota	Acinetobacter junii
+Pseudomonadota	Proteus vulgaris
+Verrucomicrobiota	1
+Other	Unclassified
+Other	Defluviitoga tunisiensis

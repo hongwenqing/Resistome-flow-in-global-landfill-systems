@@ -1,0 +1,12 @@
+Phylum	MAGs number	Total abundance	ARGs number	MDRG number
+Actinomycetota	57	277.1323945	183	57
+Bacillota	59	420.3886496	326	140
+Bacillota_A	159	458.2249348	517	141
+Bacillota_G	24	193.986446	54	21
+Bacteroidota	56	218.1233142	74	2
+Chloroflexota	17	44.1721675	24	6
+Desulfobacterota	20	18.44017711	52	34
+Patescibacteria	78	44.05324251	79	68
+Pseudomonadota	258	2018.409165	1444	777
+Verrucomicrobiota	15	18.5137947	44	25
+Other	125	416.5613526	228	105

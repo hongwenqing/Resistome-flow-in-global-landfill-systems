@@ -1,0 +1,259 @@
+R & L & B & A & AS	R & L & B & A	R & L & B & AS	R & L & A & AS	R & B & A & AS	L & B & A & AS	R & L & B	R & L & A	R & L & AS	R & B & A	R & B & AS	R & A & AS	L & B & A	L & B & AS	L & A & AS	B & A & AS	R & L	R & B	R & A	R & AS	L & B	L & A	L & AS	B & A	B & AS	A & AS	R  only	L  only	B  only	A  only	AS  only
+aac(3)-I	aac(3)-I	aac(3)-I	aac(3)-I	aac(3)-I	aac(3)-I	aac(2')-I	aac(3)-I	aac(3)-I	aac(3)-I	aac(3)-I	aac(3)-I	aac(3)-I	aac(3)-I	aac(3)-I	aac(3)-I	aac(2')-I	aac(2')-I	aac(3)-I	aac(3)-I	aac(2')-I	aac(3)-I	aac(3)-I	aac(3)-I	aac(3)-I	aac(3)-I	aac(3)-VI	AAC(6')-Iaj	aac(3)-X	Bacillus_Cluster_B_intrinsic_mph	
+aac(6')-I	aac(6')-I	aac(3)-IV	aac(6')-I	aac(6')-I	aac(6')-I	aac(3)-I	aac(6')-I	aac(3)-IIIa	aac(6')-I	aac(3)-IV	aac(6')-I	aac(6')-I	aac(3)-IV	aac(6')-I	aac(6')-I	aac(3)-I	AAC(2')-Ie	aac(6')-I	aac(3)-IIIa	aac(3)-I	aac(6')-I	aac(3)-IIIa	aac(6')-I	aac(3)-IV	aac(6')-I	AAC(6')-Ib8	AAC(6')-Ip	ADC-18	PBP-2X	
+aadA	aadA	aac(6')-I	aadA	aadA	aadA	aac(3)-II	aadA	aac(3)-IV	aadA	aac(6')-I	aadA	aadA	aac(6')-I	aadA	aadA	aac(3)-II	aac(3)-I	aadA	aac(3)-IV	aac(3)-II	aadA	aac(3)-IV	aadA	aac(6')-I	aadA	ant(4')-IIa	AcrE	adeA		
+acrA	aadE	AAC(6')-Ib7	acrA	acrA	acrA	aac(3)-IV	aadE	aac(6')-I	aadE	AAC(6')-Ib7	acrA	aadE	AAC(6')-Ib7	acrA	acrA	aac(3)-IIIa	aac(3)-II	aadE	aac(6')-I	aac(3)-IV	aadE	aac(6')-I	aadE	AAC(6')-Iaa	acrA	aph(2'')-III	acrF	adeS		
+acrB	acrA	aac(6')-II	acrB	acrB	acrB	AAC(6')-34	acrA	AAC(6')-Ib7	acrA	aac(6')-II	acrB	acrA	aac(6')-II	acrB	acrB	aac(3)-IV	aac(3)-IV	acrA	AAC(6')-Ib7	AAC(6')-34	acrA	AAC(6')-Ib7	acrA	AAC(6')-Ib7	acrB	APH(3')-VI	APH(9)-Ia	ant(4')-Ia		
+aph(3'')-I	acrB	aadA	aph(3'')-I	aph(3'')-I	aph(3'')-I	aac(6')-I	acrB	aac(6')-II	acrB	aadA	aph(3'')-I	acrB	aadA	aph(3'')-I	aph(3'')-I	AAC(6')-34	aac(3)-VII	acrB	aac(6')-II	aac(6')-I	acrB	aac(6')-II	acrB	aac(6')-II	aph(3'')-I	aph(4)-I	CfxA6	arr-7		
+aph(6)-I	aph(3''')-III	abeS	aph(6)-I	aph(6)-I	aph(6)-I	AAC(6')-Ib7	aph(3''')-III	aadA	aph(3''')-III	abeS	aph(6)-I	aph(3''')-III	abeS	aph(6)-I	aph(6)-I	aac(6')-I	AAC(6')-34	aph(3''')-III	aadA	AAC(6')-Iak	aph(3''')-III	aadA	aph(3''')-III	aadA	aph(6)-I	carA	clbC	arr-8		
+ArlR	aph(3'')-I	acrA	ArlR	ArlR	ArlR	AAC(6')-Ie-APH(2'')-Ia	aph(3'')-I	abeS	aph(3'')-I	acrA	ArlR	aph(3'')-I	acrA	ArlR	ArlR	AAC(6')-Ib'	aac(6')-I	aph(3'')-I	abeS	AAC(6')-Ib7	aph(3'')-I	abeS	aph(3'')-I	abeS	ArlR	catV	CTX-M	BahA		
+bacA	aph(6)-I	acrB	bacA	bacA	bacA	aac(6')-II	aph(6)-I	acrA	aph(6)-I	acrB	bacA	aph(6)-I	acrB	bacA	bacA	AAC(6')-Ib7	AAC(6')-Ib7	aph(6)-I	acrA	AAC(6')-Ie-APH(2'')-Ia	aph(6)-I	acrA	aph(6)-I	acrA	bacA	cpaA	dfrA2d	Bsui_mprF		
+catB	ArlR	adeH	catB	catB	catB	aadA	ArlR	acrB	ArlR	adeH	catB	ArlR	adeH	catB	catB	AAC(6')-Ie-APH(2'')-Ia	AAC(6')-Ie-APH(2'')-Ia	ArlR	acrB	aac(6')-II	ArlR	acrB	ArlR	acrB	catB	DHA	DNA-binding_transcriptional_regulator_gadX	chrB		
+cob(I)alamin_adenolsyltransferase	bacA	ADP-ribosylating_transferase_arr	cob(I)alamin_adenolsyltransferase	cob(I)alamin_adenolsyltransferase	cob(I)alamin_adenolsyltransferase	aadA13	bacA	adeH	bacA	ADP-ribosylating_transferase_arr	cob(I)alamin_adenolsyltransferase	bacA	ADP-ribosylating_transferase_arr	cob(I)alamin_adenolsyltransferase	cob(I)alamin_adenolsyltransferase	aac(6')-II	aac(6')-II	bacA	adeH	aadA	bacA	adeH	bacA	adeH	cob(I)alamin_adenolsyltransferase	ermE	Ecol_LamB	clbB		
+emrE	bcrA	aph(3'')-I	emrE	emrE	emrE	aadD	bcrA	ADP-ribosylating_transferase_arr	bcrA	aph(3'')-I	emrE	bcrA	aph(3'')-I	emrE	emrE	aadA	aadA	bcrA	ADP-ribosylating_transferase_arr	aadA13	bcrA	ADP-ribosylating_transferase_arr	bcrA	ADP-ribosylating_transferase_arr	emrE	FomB	emrK	dfrG		
+ermF	BRP(MBL)	aph(6)-I	ermF	ermF	ermF	aadE	BRP(MBL)	aph(3'')-I	BRP(MBL)	aph(6)-I	ermF	BRP(MBL)	aph(6)-I	ermF	ermF	aadA13	aadA13	BRP(MBL)	aph(3'')-I	aadD	BRP(MBL)	aph(3'')-I	BRP(MBL)	aph(3'')-I	ermF	FosA5	eptA	ermH		
+golS	catB	ArlR	golS	golS	golS	aadK	catB	aph(6)-I	catB	ArlR	golS	catB	ArlR	golS	golS	aadA9	aadA25	catB	aph(6)-I	aadE	catB	aph(6)-I	catB	aph(6)-I	golS	KHM-1	FONA-6	FosK		
+kdpE	cob(I)alamin_adenolsyltransferase	bacA	kdpE	kdpE	kdpE	abeM	cob(I)alamin_adenolsyltransferase	ArlR	cob(I)alamin_adenolsyltransferase	bacA	kdpE	cob(I)alamin_adenolsyltransferase	bacA	kdpE	kdpE	aadB	aadD	cob(I)alamin_adenolsyltransferase	ArlR	aadK	cob(I)alamin_adenolsyltransferase	ArlR	cob(I)alamin_adenolsyltransferase	ArlR	kdpE	KPC	FosA3	mdsB		
+ksgA	emrE	baeR	ksgA	ksgA	ksgA	abeS	emrE	bacA	emrE	baeR	ksgA	emrE	baeR	ksgA	ksgA	aadD	aadE	emrE	bacA	abeM	emrE	bacA	emrE	bacA	ksgA	lrfA	FosC2	mtrR		
+norB	erm(36)	bleO	norB	norB	norB	acrA	erm(36)	baeR	erm(36)	bleO	norB	erm(36)	bleO	norB	norB	aadE	aadK	erm(36)	baeR	abeS	erm(36)	baeR	erm(36)	baeR	norB	oleB	gadW	RTG-5		
+ompR	ermB	bleomycin_resistance_protein	ompR	ompR	ompR	acrB	ermB	bleO	Erm(37)	bleomycin_resistance_protein	ompR	ermB	bleomycin_resistance_protein	ompR	ompR	aadK	abeM	Erm(37)	bleO	acrA	ermB	bleO	Erm(37)	bleO	ompR	oleD	lsaC	sgm		
+oprM	ermF	bpeF	oprM	oprM	oprM	adeB	ermF	bleomycin_resistance_protein	ermB	bpeF	oprM	ermF	bpeF	oprM	oprM	abeM	abeS	ermB	bleomycin_resistance_protein	acrB	ermF	bleomycin_resistance_protein	ermB	bleomycin_resistance_protein	oprM	otrC	LuxR	smeS		
+rpoB2	ermG	cAMP-regulatory_protein	rpoB2	rpoB2	rpoB2	adeC	ermG	bpeF	ermF	cAMP-regulatory_protein	rpoB2	ermG	cAMP-regulatory_protein	rpoB2	rpoB2	abeS	acrA	ermF	bpeF	ADC-8	ermG	bpeF	ermF	bpeF	rpoB2	qacB	mdtB	vanA		
+sul1	fosA	catB	sul1	sul1	sul1	adeF	fosA	cAMP-regulatory_protein	ermG	catB	sul1	fosA	catB	sul1	sul1	acrA	acrB	ermG	cAMP-regulatory_protein	adeB	fosA	cAMP-regulatory_protein	ermG	cAMP-regulatory_protein	sul1	QnrB22	mdtF	vanD		
+sul2	fosX	ceoB	sul2	sul2	sul2	adeH	fosX	catB	fosA	ceoB	sul2	fosX	ceoB	sul2	sul2	acrB	adeB	fosA	catB	adeC	fosX	catB	fosA	catB	sul2	QnrVC5	mdtM	vanKI		
+tetA(48)	golS	cob(I)alamin_adenolsyltransferase	tetA(48)	tetA(48)	tetA(48)	adeI	golS	ceoB	fosX	cob(I)alamin_adenolsyltransferase	tetA(48)	golS	cob(I)alamin_adenolsyltransferase	tetA(48)	tetA(48)	adeB	adeC	fosX	ceoB	adeF	golS	ceoB	fosX	ceoB	tetA(48)	R39	mdtP	vgaD		
+tetR	kdpE	cpxR	tetR	tetR	tetR	adeK	kdpE	class_B	golS	cpxR	tetR	kdpE	cpxR	tetR	tetR	adeC	adeF	golS	class_B	adeH	kdpE	class_B	golS	cob(I)alamin_adenolsyltransferase	tetR	Smar_Omp1	mexW	VIM		
+tetX	ksgA	dfrA12	tetX	tetX	tetX	adeN	ksgA	cob(I)alamin_adenolsyltransferase	kdpE	dfrA12	tetX	ksgA	dfrA12	tetX	tetX	adeF	adeH	kdpE	cob(I)alamin_adenolsyltransferase	adeI	ksgA	cob(I)alamin_adenolsyltransferase	kdpE	cpxR	tetX	spcN	mgrB			
+TriC	lnuA	efrB	TriC	TriC	TriC	adeR	lnuA	cpxR	ksgA	efrB	TriC	lnuA	efrB	TriC	TriC	adeH	adeI	ksgA	cpxR	adeK	lnuA	cpxR	ksgA	dfrA12	TriC	streptothricin_acetyltransferase	MOX			
+vatB	lnuC	emrB	vatB	vatB	vatB	ADP-ribosylating_transferase_arr	lnuC	dfrA12	lnuA	emrB	vatB	lnuC	emrB	vatB	vatB	adeI	adeK	lnuA	dfrA12	adeN	lnuC	dfrA12	lnuA	efrB	vatB	tet(33)	mtrC			
+vatF	msrE	emrE	vatF	vatF	vatF	APH(2'')-If	msrE	efrB	lnuC	emrE	vatF	msrE	emrE	vatF	vatF	adeK	adeN	lnuC	efrB	adeR	msrE	efrB	lnuC	emrB	vatF	tetA(46)	OXY			
+	norB	ermF				aph(3''')-III	norB	emrB	msrE	ermF		norB	ermF			adeN	adeR	msrE	emrB	ADP-ribosylating_transferase_arr	norB	emrB	msrE	emrE		tetZ	patB			
+	ompR	floR				aph(3'')-I	ompR	emrE	norB	floR		ompR	floR			adeR	ADP-ribosylating_transferase_arr	norB	emrE	APH(2'')-If	ompR	emrE	norB	ermF		tlcC	PEDO-1			
+	oprM	golS				aph(3')-I	oprM	ereA	ompR	golS		oprM	golS			ADP-ribosylating_transferase_arr	APH(2'')-If	ompR	ereA	aph(2'')-II	oprM	ereA	ompR	floR		vatA	pmrA			
+	rpoB2	kdpE				aph(6)-I	rpoB2	ermF	oprM	kdpE		pp-flo	kdpE			ant(2'')-I	aph(3''')-III	oprM	ermF	aph(3''')-III	pp-flo	ermF	oprM	golS		VEB-4	qnrS			
+	sul1	ksgA				ArlR	sul1	floR	rpoB2	ksgA		rpoB2	ksgA			aph(2'')-Ie	aph(3'')-I	rpoB2	floR	aph(3'')-I	rpoB2	floR	pp-flo	kdpE		VEB-5	QnrS9			
+	sul2	LlmA_23S_CLI				arnA	sul2	golS	sul1	LlmA_23S_CLI		sul1	LlmA_23S_CLI			APH(2'')-If	aph(3')-I	sul1	golS	aph(3')-I	sul1	golS	rpoB2	ksgA		viomycin_phosphotransferase	rmtF			
+	tetA(48)	macB				arr-4	tetA(48)	kdpE	sul2	macB		sul2	macB			aph(3''')-III	aph(3')-IIb	sul2	kdpE	APH(3')-IIa	sul2	kdpE	sul1	LlmA_23S_CLI			smeC			
+	tetR	mdtD				arr-5	tetR	ksgA	tetA(48)	MCR-5		tetA(48)	mdtD			aph(3'')-I	aph(6)-I	tetA(48)	ksgA	aph(6)-I	tetA(48)	ksgA	sul2	macB			tet(40)			
+	tetX	mexA				bacA	tetX	LlmA_23S_CLI	tetR	mdtD		tetR	mexA			aph(3')-I	ArlR	tetR	LlmA_23S_CLI	ArlR	tetR	LlmA_23S_CLI	tetA(48)	MCR-5			tet40			
+	TriC	mexE				baeR	TriC	macB	tetX	mexA		tetW	mexE			aph(6)-I	arnA	tetX	macB	arnA	tetW	macB	tetR	mdtD			tet41			
+	vatB	mexF				bcrA	vatB	mdtD	TriC	mexE		tetX	mexF			ArlR	arr-4	TriC	MCR-5	arr-4	tetX	mdtD	tetW	mexA			tet44			
+	vatF	mexT				bleO	vatF	mexA	vatB	mexF		TriC	mexT			arnA	arr-5	vatB	mdtD	arr-5	TriC	mexA	tetX	mexE			vanG			
+		mexX				bleomycin_resistance_protein		mexE	vatF	mexT		vatB	mexX			arr-4	AxyX	vatF	mexA	bacA	vatB	mexE	TriC	mexF			Vcho_OmpU			
+		mphA				bpeF		mexF		mexX		vatF	mphA			arr-5	bacA		mexE	baeR	vatF	mexF	vatB	mexT			VEB-1			
+		Mrx				BRP(MBL)		mexT		mphA			Mrx			AxyY	baeR		mexF	bcrA		mexT	vatF	mexX			VEB-2			
+		mtrD				cAMP-regulatory_protein		mexX		Mrx			mtrD			bacA	bcrA		mexT	bleO		mexX		mphA			VEB-3			
+		norB				CARB		mphA		mtrD			norB			baeR	bcrC		mexX	bleomycin_resistance_protein		mphA		Mrx			VEB-6			
+		ompR				carO		Mrx		norB			ompR			baeS	bleO		MexZ	bpeF		Mrx		mtrD			YojI			
+		opcM				catA		mtrD		ompR			opcM			bcrA	bleomycin_resistance_protein		mphA	BRP(MBL)		mtrD		norB						
+		oprJ				catB		norB		opcM			oprJ			bicyclomycin-multidrug_efflux_protein_bcr	bpeF		Mrx	cAMP-regulatory_protein		norB		ompR						
+		oprM				catQ		ompR		oprA			oprM			bleO	BRP(MBL)		mtrD	CARB		ompR		opcM						
+		oqxB				ccrA		opcM		oprJ			oqxB			bleomycin_resistance_protein	cAMP-regulatory_protein		norB	carO		opcM		oprA						
+		OXA				ceoB		oprJ		oprM			OXA			bpeF	CARB		ompR	catA		oprJ		oprJ						
+		Paer_emrE				cfrC		oprM		oqxA			Paer_emrE			BRP(MBL)	carO		opcM	catB		oprM		oprM						
+		patA				class_A		oqxB		oqxB			patA			cAMP-regulatory_protein	catA		oprA	catD		oqxB		oqxA						
+		qacH				class_C		OXA		OXA			qacH			CARB	catB		oprJ	catQ		OXA		oqxB						
+		rosA				cmeB		Paer_emrE		Paer_emrE			rosA			carO	catB10		oprM	ccrA		Paer_emrE		OXA						
+		rosB				cmlA		patA		patA			rosB			catA	catQ		oqxA	ceoB		patA		Paer_emrE						
+		rpoB2				cmlA4		qacH		qacH			rpoB2			catB	CatU		oqxB	cfrC		qacH		patA						
+		smeD				cob(I)alamin_adenolsyltransferase		rosA		rosA			smeD			catQ	ccrA		OXA	CfxA2		rosA		qacH						
+		smeF				cpxR		rosB		rosB			smeF			ccrA	ceoB		Paer_emrE	class_A		rosB		rosA						
+		smeR				dfrA1		rpoB2		rpoB2			smeR			ceoB	cfrC		patA	class_C		rpoB2		rosB						
+		sul1				dfrA12		smeD		smeD			sul1			cfrC	class_A		qacH	cmeB		smeD		rpoB2						
+		sul2				dfrA14		smeF		smeF			sul2			class_A	class_C		rosA	cmlA		smeF		smeD						
+		tet34				dfrA16		smeR		smeR			tet34			class_B	clbA		rosB	cmlA4		smeR		smeF						
+		tetA				dfrA3		sul1		sul1			tetA			class_C	cmeB		rpoB2	cob(I)alamin_adenolsyltransferase		sul1		smeR						
+		tetA(48)				DNA-binding_protein_H-NS		sul2		sul2			tetA(48)			cmeB	cmlA		smeD	cpxR		sul2		sul1						
+		tetG				EdeQ		tet34		tet34			tetG			cmlA	cmlA4		smeF	CrpP		tet34		sul2						
+		tetR				efmA		tetA		tetA			tetR			cmlA4	cob(I)alamin_adenolsyltransferase		smeR	dfrA1		tetA		tet34						
+		tetX				efpA		tetA(48)		tetA(48)			tetX			cob(I)alamin_adenolsyltransferase	cpxR		sul1	dfrA12		tetA(48)		tetA						
+		TriC				efrA		tetG		tetG			TriC			cpxA	dfrA1		sul2	dfrA14		tetG		tetA(48)						
+		ugd				efrB		tetR		tetR			ugd			cpxR	dfrA12		tet34	dfrA16		tetR		tetG						
+		vanR				emrA		tetX		tetX			vanR			dfrA1	dfrA14		tetA	dfrA3		tetX		tetR						
+		vanU				emrB		TriC		TriC			vanU			dfrA12	dfrA16		tetA(48)	DNA-binding_protein_H-NS		TriC		tetX						
+		vatB				EmrB-QacA_family_major_facilitator_transporter		ugd		ugd			vatB			dfrA14	dfrA3		tetG	Ecol_mipA		ugd		TriC						
+		vatF				emrE		vanR		vanR			vatF			dfrA15	dfrB6		tetR	EdeQ		vanR		ugd						
+						emrR		vanU		vanU						dfrA16	DNA-binding_protein_H-NS		tetX	efmA		vanU		vanR						
+						erm(33)		vatB		vatB						dfrA17	EdeQ		TriC	efpA		vatB		vanU						
+						erm(35)		vatF		vatF						dfrA22	efmA		ugd	efrA		vatF		vatB						
+						erm(36)										dfrA3	efpA		vanR	efrB				vatF						
+						erm(39)										dfrA5	efrA		vanU	emrA										
+						erm(41)										dfrB2	efrB		vatB	emrB										
+						erm(TR)										DNA-binding_protein_H-NS	emrA		vatF	EmrB-QacA_family_major_facilitator_transporter										
+						ermA										EdeQ	emrB			emrE										
+						ermB										efmA	EmrB-QacA_family_major_facilitator_transporter			emrR										
+						ermC										efpA	emrE			ereB										
+						ermF										efrA	emrR			erm(33)										
+						ermG										efrB	erm(33)			erm(35)										
+						ermT										emrA	erm(35)			erm(36)										
+						ermX										emrB	erm(36)			erm(39)										
+						floR										EmrB-QacA_family_major_facilitator_transporter	Erm(37)			erm(41)										
+						fosA										emrD	erm(39)			erm(TR)										
+						fosB										emrE	erm(41)			ermA										
+						fosX										emrR	erm(TR)			ermB										
+						golS										ereA	ermA			ermC										
+						kdpE										erm(33)	ermB			ermF										
+						ksgA										erm(35)	ermC			ermG										
+						LlmA_23S_CLI										erm(36)	ermF			ermT										
+						lmrA										erm(39)	ermG			ermX										
+						lmrB										erm(41)	ermO			floR										
+						lmrD										erm(TR)	ermT			fosA										
+						lnuA										ermA	ermX			fosB										
+						lnuB										ermB	floR			fosX										
+						lnuC										ermC	fosA			golS										
+						lnuD										ermF	fosB			kdpE										
+						lnuE										ermG	fosX			ksgA										
+						lnuG										ermT	golS			LlmA_23S_CLI										
+						LRA										ermX	HMB-1			lmrA										
+						lsa										floR	kdpE			lmrB										
+						lsaE										fosA	ksgA			lmrD										
+						macA										fosB	LlmA_23S_CLI			lnuA										
+						macB										fosX	lmrA			lnuB										
+						major_facilitator_superfamily_transporter										golS	lmrB			lnuC										
+						marA										kdpE	lmrD			lnuD										
+						marR										ksgA	lnuA			lnuE										
+						MCR-4										LlmA_23S_CLI	lnuB			lnuG										
+						mdfA										lmrA	lnuC			LpeA										
+						mdtA										lmrB	lnuD			LRA										
+						mdtD										lmrD	lnuE			lsa										
+						mdtG										lnuA	lnuG			lsaE										
+						mdtH										lnuB	LRA			macA										
+						mdtK										lnuC	lsa			macB										
+						mefA										lnuD	lsaE			major_facilitator_superfamily_transporter										
+						mel										lnuE	macA			marA										
+						mepA										lnuG	macB			marR										
+						metallo-beta-lactamase										LRA	major_facilitator_superfamily_transporter			MCR-4										
+						mexA										lsa	marA			mdfA										
+						mexB										lsaE	marR			mdtA										
+						mexC										macA	MCR-2			mdtD										
+						mexD										macB	MCR-4			mdtG										
+						mexE										major_facilitator_superfamily_transporter	MCR-5			mdtH										
+						mexF										marA	mdfA			mdtK										
+						mexH										marR	mdsC			mdtL										
+						MexL										MCR-4	mdtA			mdtN										
+						mexN										mdfA	mdtD			mefA										
+						mexT										mdtA	mdtG			mel										
+						mexX										mdtC	mdtH			mepA										
+						mphA										mdtD	mdtK			metallo-beta-lactamase										
+						mphB										mdtE	mefA			mexA										
+						mphD										mdtG	mel			mexB										
+						Mrx										mdtH	mepA			mexC										
+						msrE										mdtK	metallo-beta-lactamase			mexD										
+						mtrD										mefA	mexA			mexE										
+						multidrug_ABC_transporter										mel	mexB			mexF										
+						MuxB										mepA	mexC			mexH										
+						MuxC										metallo-beta-lactamase	mexD			MexL										
+						myrA										mexA	mexE			mexN										
+						NmcR										mexB	mexF			mexT										
+						norB										mexC	mexG			mexX										
+						ompR										mexD	mexH			mphA										
+						opcM										mexE	MexL			mphB										
+						oprJ										mexF	mexN			mphD										
+						oprM										mexH	mexQ			mphG										
+						oprN										MexL	mexT			Mrx										
+						oqxB										mexN	mexX			msrE										
+						OXA										mexT	mgtA			mtrD										
+						Paer_emrE										mexX	mphA			multidrug_ABC_transporter										
+						patA										mfpA	mphB			MuxB										
+						PmrF										mphA	mphD			MuxC										
+						qacG										mphB	Mrx			myrA										
+						qacH										mphD	msrC			NmcR										
+						qepA										Mrx	msrE			norB										
+						QnrVC6										msrE	mtrD			ompR										
+						ramA										mtrD	multidrug_ABC_transporter			opcM										
+						rifampin_monooxygenase										multidrug_ABC_transporter	MuxA			oprJ										
+						rosA										MuxB	MuxB			oprM										
+						rosB										MuxC	MuxC			oprN										
+						rphA										myrA	myrA			oqxB										
+						rphB										NDM	NmcR			OXA										
+						rpoB2										NmcR	norB			Paer_emrE										
+						RTG-4										norB	ompR			patA										
+						SAT-4										OKP-A	opcM			PER										
+						Sfra_tlrB_TYL										ompF	oprA			PmrF										
+						SHV										ompR	oprJ			pp-flo										
+						smeD										opcM	oprM			qacG										
+						smeF										opmD	oprN			qacH										
+						smeR										oprJ	OprZ			qepA										
+						Ssui_ACT_CHL										oprM	oqxA			QnrVC6										
+						streptomycin_resistance_protein										oprN	oqxB			ramA										
+						sul1										oqxB	OXA			rifampin_monooxygenase										
+						sul2										OXA	Paer_emrE			rosA										
+						sul3										Paer_emrE	patA			rosB										
+						tap										patA	PmrF			rphA										
+						tet31										PBP-1A	puromycin_resistance_protein			rphB										
+						tet34										PBP-1B	PvrR			rpoB2										
+						tet35										penA	qacG			RTG-4										
+						tet36										PmrF	qacH			SAT-4										
+						tetA										porin_OmpC	qepA			Sfra_tlrB_TYL										
+						tetA(48)										qacG	qnrA			SHV										
+						tetB(48)										qacH	QnrVC6			smeD										
+						tetG										qepA	ramA			smeF										
+						tetH										QnrVC6	rifampin_monooxygenase			smeR										
+						tetL										ramA	rosA			Ssui_ACT_CHL										
+						tetM										rifampin_monooxygenase	rosB			streptomycin_resistance_protein										
+						tetR										rosA	rphA			sul1										
+						tetS										rosB	rphB			sul2										
+						tetV										rphA	rpoB2			sul3										
+						tetX										rphB	rpsD_(ramA_or_sud2)			tap										
+						TolC										rpoB2	RTG-4			TEM										
+						TriA										RTG-4	SAT-2			tet(W/N/W)										
+						TriB										SAT-3	SAT-4			tet31										
+						TriC										SAT-4	Saur_mupA_MUP			tet32										
+						Type_A_NfxB										sdiA	Sfra_tlrB_TYL			tet34										
+						ugd										Sfra_tlrB_TYL	SHV			tet35										
+						vanE										SHV	smeD			tet36										
+						vanI										smeD	smeF			tetA										
+						vanR										smeF	smeR			tetA(48)										
+						vanRI										smeR	Ssui_ACT_CHL			tetB(48)										
+						vanS										Ssui_ACT_CHL	streptomycin_resistance_protein			tetG										
+						vanU										streptomycin_resistance_protein	sul1			tetH										
+						vanW										sul1	sul2			tetL										
+						vanX										sul2	sul3			tetM										
+						vanZ										sul3	tap			tetO										
+						vatB										tap	tcmA			tetP										
+						vatC										tet(59)	tet31			tetQ										
+						vatE										tet31	tet34			tetR										
+						vatF										tet34	tet35			tetS										
+						VEB-7										tet35	tet36			tetV										
+						vgaA										tet36	tetA			tetW										
+						vgaC										tet39	tetA(48)			tetX										
+						ykkC										tetA	tetB			TLA-1										
+						ykkD										tetA(48)	tetB(48)			TolC										
+																tetB(48)	tetB(60)			TriA										
+																tetC	tetG			TriB										
+																tetD	tetH			TriC										
+																tetE	tetL			Type_A_NfxB										
+																tetG	tetM			ugd										
+																tetH	tetR			vanE										
+																tetL	tetS			vanI										
+																tetM	tetV			vanR										
+																tetR	tetX			vanRI										
+																tetS	thiostrepton_resistance_methylase_tsnR			vanS										
+																tetV	TolC			vanU										
+																tetX	TriA			vanW										
+																tetY	TriB			vanX										
+																TolC	TriC			vanXI										
+																TriA	Type_A_NfxB			vanZ										
+																TriB	ugd			vatB										
+																TriC	vanE			vatC										
+																Type_A_NfxB	vanH			vatE										
+																ugd	vanI			vatF										
+																vanE	vanJ			VEB-7										
+																vanI	vanR			vgaA										
+																vanR	vanRI			vgaC										
+																vanRI	vanS			ykkC										
+																vanS	vanU			ykkD										
+																vanU	vanW													
+																vanW	vanX													
+																vanX	vanY													
+																vanZ	vanZ													
+																vatB	vatB													
+																vatC	vatC													
+																vatE	vatE													
+																vatF	vatF													
+																VEB-7	vatG													
+																vgaA	VEB-7													
+																vgaC	vgaA													
+																ykkC	vgaC													
+																ykkD	ykkC													
+																	ykkD													

@@ -1,0 +1,79 @@
+---
+title: "Figur1 Veen"
+author: "Wenqing Hong"
+date: "2023-07-29"
+output: html_document
+---
+```{r}
+library(UpSetR)
+library(ggplot2)
+library(grid)
+library(plyr)
+library(openxlsx)
+library(RColorBrewer)
+```
+
+
+
+```{r}
+A <- c(`R&L&B&A&AS`=	12,AS=0,B=0,A =0,`R&L&B`=	19,`R&B&AS`=16,`R&B&A&AS`=12,L =	0,R=	0,`R&A&AS`=12,`B&A`	=13,`B&AS`=	16,`A&AS`=12,`L&AS`=	16,`L&A`	=13,`R&AS`=	16,`L&B`=	19,`R&B`=21,`R&A`=	13,`B&A&AS`=	12,`R&L`=	20,`L&A&AS`=	12,`R&B&A`	=13,`L&B&A`=13,`L&B&AS`	=16,`R&L&AS`	=16,`R&L&A`=	13,`L&B&A&AS`=	12,`R&L&A&AS`=	12,`R&L&B&A`	=13,`R&L&B&AS`	=16)
+```
+
+
+```{r}
+
+upset(fromExpression(A),order.by = "freq")
+library(eulerr)
+venn_plot <- venn(A)
+plot(venn_plot)
+```
+
+```{r}
+subtype <- c(`R&L&B&A&AS`=28,
+`R&L&A&AS`=28,
+`AS`=0,
+`R&L&B&A`=40,
+`A`=2,
+`B`=24,
+`R`=34,
+`L&A`=42,
+`B&A`=43,
+`L`=46,
+`A&AS`=28,
+`B&AS`=78,
+`L&AS`=77,
+`L&B`=244,
+`R&AS`=81,
+`R&B`=258,
+`R&A`=41,
+`R&L`=257,
+`L&A&AS`=28,
+`B&A&AS`=28,
+`L&B&AS`=74,
+`L&B&A`=42,
+`R&A&AS`=28,
+`R&B&AS`=77,
+`R&B&A`=41,
+`R&L&AS`=77,
+`R&L&A`=40,
+`L&B&A&AS`=28,
+`R&L&B`=220,
+`R&L&B&AS`=74,
+`R&B&A&AS`=28)
+```
+
+```{r}
+upset(fromExpression(subtype),order.by = "freq",
+      point.size=4,
+      shade.color="red",
+      line.size=1,
+      mainbar.y.label="Intersection size",
+      main.bar.color = 'black',
+      sets.x.label="Set size", 
+      mb.ratio = c(0.7, 0.3)
+     )
+```
+
+
+
+
