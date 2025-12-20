@@ -1,0 +1,210 @@
+---
+title: "Figure 1 PCOA"
+author: "Wenqing Hong"
+date: "2023-07-29"
+output: html_document
+---
+```{r}
+remove(list = ls())
+```
+
+```{r}
+library(vegan)
+library(ggplot2)
+library(ggthemes)
+library(ggstar)
+library(patchwork)
+
+otu <- read.csv('only Type.csv',row.names = 1,header = T)
+group <- read.csv('Type_group.csv',header = T)
+group1 <- group[, c(1, 3)]
+distance <- vegdist(otu, method = 'bray')
+pcoa<- pcoa(distance, correction = "none", rn = NULL)
+```
+
+```{r}
+group_factor <- factor(group1[, 2])
+beta_disp <- betadisper(d = distance, group = group_factor)
+permutest(beta_disp, pairwise = FALSE)
+```
+
+```{r}
+
+PC1 = pcoa$vectors[,1]
+PC2 = pcoa$vectors[,2]
+plotdata <- data.frame(rownames(pcoa$vectors),PC1,PC2,group$Group)
+
+plotdata$ID <- rownames(plotdata)
+names(plotdata)[2:3] <- c('PCoA1', 'PCoA2')
+```
+
+```{r}
+
+eig = pcoa$eig
+
+
+pca <- merge(plotdata, group, by = 'ID', all.x = TRUE)
+head(pca)
+
+pc1 <-floor(pcoa$values$Relative_eig[1]*100)
+pc2 <-floor(pcoa$values$Relative_eig[2]*100)
+```
+
+```{r}
+p <- ggplot() +
+  geom_point(data = pca,
+             aes(x = PCoA1, y = PCoA2, col = Type, starshape= Group)) + 
+  theme_bw()
+p
+```
+```{r}
+
+mytheme <- theme_bw() +
+  theme(legend.title = element_blank(),
+        legend.position = 'right',
+        panel.grid.major = element_blank(),
+        panel.grid.minor = element_blank(),
+        panel.background = element_blank())
+
+
+mycol1 <- c('#fed254','#2f9dde','#eb5a2e','#90b463','#f2953d','#59bec5','#fac98b','#c5cfe6')
+mycol2 <- c()
+
+
+p1 <- ggplot() +
+  geom_star(data = pca,
+             aes(x = PCoA1,y = PCoA2,fill = Type,starshape= Group),
+             size = 3) + 
+  scale_color_manual(values = mycol1) + 
+
+  xlab(paste("PC1 ( ",pc1,"%"," )",sep="")) +   
+  ylab(paste("PC2 ( ",pc2,"%"," )",sep=""))+
+  mytheme
+p1
+p2 <- p1 + stat_ellipse(data = pca,
+               aes(x = PCoA1,y = PCoA2, color = Group),
+               level = 0.95, linetype = 1, show.legend = FALSE,size=1.5)+
+  scale_color_manual(values = c("L"="#8bc2c4","R"="#b8da9b","AS"="#fbe0ad","A"="#d294ab","B"="#af9fcc"))
+  
+
+p2
+```
+
+```{r}
+
+mytheme2 <- theme_classic() +
+  theme(legend.title = element_blank(),
+        legend.position = 'right',
+        axis.title = element_blank(),
+        axis.text = element_blank(),
+        axis.ticks = element_blank())
+  
+
+pp <- ggplot(data = pca) +
+  geom_density(aes(x = PCoA2, fill = Group, color = Group),
+               alpha = 0.66, position = 'identity') +
+  scale_color_manual(values = c("L"="#8bc2c4","R"="#b8da9b","AS"="#fbe0ad","A"="#d294ab","B"="#af9fcc")) +
+  scale_fill_manual(values = c("L"="#8bc2c4","R"="#b8da9b","AS"="#fbe0ad","A"="#d294ab","B"="#af9fcc")) +
+  mytheme2+coord_flip()
+pp
+```
+
+
+```{r}
+pp4 <- ggplot(data = pca) +
+  geom_violin(aes(x = PCoA1, y = Group, fill=Group,color = Group),
+               alpha = 0.85, position = 'identity',) +
+  geom_jitter(aes(x = PCoA1, y = Group, fill = Group, color = Group),
+                width = 0.3, height =0.08)+
+  scale_color_manual(values = c("L"="#8bc2c4","R"="#b8da9b","AS"="#fbe0ad","A"="#d294ab","B"="#af9fcc")) +
+  scale_fill_manual(values = c("L"="#8bc2c4","R"="#b8da9b","AS"="#fbe0ad","A"="#d294ab","B"="#af9fcc")) +
+  mytheme2 
+pp4
+```
+
+```{r}
+pcoa.adonis_basic <- adonis(distance ~ Group, 
+                           data = pca, 
+                           distance = "bray")
+pcoa.adonis_basic$aov.tab
+
+p4 <- ggplot(pca, aes(PCoA1, PCoA2)) +
+  geom_text(aes(x = -0.5,y = 0.6,label = paste("PERMANOVA",  "R2 =0.1662",  "p-value =0.001 ",sep = "")),
+            size = 7) +
+  theme_bw() +
+  xlab("") + ylab("") +
+  theme(panel.grid=element_blank(), 
+        axis.title = element_blank(),
+        axis.line = element_blank(),
+        axis.ticks = element_blank(),
+        axis.text = element_blank())
+p4
+```
+
+```{r}
+pp5 <- pp4 + p4+ p2 + pp +
+  plot_layout(guides = 'collect',
+              widths = c(4, 1), heights = c(1,4)) &
+  theme(legend.position='right')
+pp5
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+```{r}
+#根据分组计算样本边界点：
+A <- pca[pca$Group == 'A', 1:3]
+AS <- pca[pca$Group == 'AS', 1:3]
+L <- pca[pca$Group == 'L', 1:3]
+R<- pca[pca$Group == 'R', 1:3]
+B <- pca[pca$Group == 'B', 1:3]
+
+border1 <- A[chull(A),]
+border2 <- AS[chull(AS),]
+border3 <- L[chull(L),]
+border4 <- R[chull(R),]
+border5 <- B[chull(B),]
+```
+
+```{r}
+#描边：
+p3 <- p1 +
+  geom_polygon(data = border1, aes(x = PCoA1,y = PCoA2, color ="#d294ab"),
+               fill = NA, show.legend = FALSE) +
+  geom_polygon(data = border2, aes(x = PCoA1,y = PCoA2,color = "#fbe0ad"),
+               fill = NA, show.legend = FALSE)+ 
+  geom_polygon(data = border3, aes(x = PCoA1,y = PCoA2, color ="#8bc2c4"),
+               fill = NA, show.legend = FALSE)+
+  geom_polygon(data = border4, aes(x = PCoA1,y = PCoA2,color = "#b8da9b"),
+               fill = NA, show.legend = FALSE)+
+  geom_polygon(data = border5, aes(x = PCoA1,y = PCoA2,color ="#af9fcc"),
+               fill = NA, show.legend = FALSE)
+p3
+```
+
